@@ -1,0 +1,11 @@
+deepface
+opencv-python
+mediapipe
+fastapi
+uvicorn
+requests
+pillow
+numpy
+pandas
+tf-keras
+face_recognition
